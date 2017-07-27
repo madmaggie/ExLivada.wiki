@@ -1,7 +1,6 @@
 
 ### Meniuri - Interfete DB
-1. (E) Editare Date Gestiune -> Editare Date Firma
-
+1. (E) Editare Date Firma
       Menu
         * Editare Date Gestiune
 
