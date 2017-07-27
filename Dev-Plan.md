@@ -1,12 +1,11 @@
 
 ### Meniuri - Interfete DB
 1. (E) Editare Date Gestiune -> Editare Date Firma
-      Menu
 
+      Menu
         * Editare Date Gestiune
 
        Tables
-
         * Firme
 
 2. (E) Editare Date Gestiune -> Tipuri articole si servicii
